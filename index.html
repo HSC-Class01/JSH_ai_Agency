@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1eb"><title>JSH Style Atelier | AI Fashion Stylist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">J</span><span>JSH <b>STYLE ATELIER</b></span></a><nav><a href="#trend">TREND</a><a href="#analysis">AI STYLING</a><a href="#about">ABOUT</a></nav><a class="nav-cta" href="#analysis">스타일 진단 시작 ↗</a></header>
+<main>
+<section class="hero" id="trend">
+  <div class="hero-copy"><p class="eyebrow">YOUR PERSONAL AI FASHION STYLIST · 2026 FW</p><h1>옷을 고르는 순간,<br><em>나만의 스타일</em>이 시작돼요.</h1><p class="hero-desc">이번 시즌 트렌드부터 퍼스널 컬러, 얼굴 이미지와 체형까지. 나를 가장 잘 표현하는 스타일을 찾아드릴게요.</p><a class="primary-btn" href="#analysis">나만의 스타일 찾기 <span>↗</span></a><div class="hero-note"><span class="dot"></span> TREND-LED · COLOR-AWARE · BODY-FIT</div></div>
+  <div class="hero-visual"><img src="https://images.unsplash.com/photo-153910 tentang" onerror="this.src='https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1100&q=85'" alt="패션 에디토리얼 룩"><div class="floating-card"><small>THE STYLE EDIT</small><strong>Find your<br>own silhouette.</strong><span>CURATED FOR YOU — 01/26</span></div></div>
+</section>
+<section class="trend-section section-wrap"><div class="section-head"><div><p class="eyebrow">THE EDIT / 01</p><h2>지금 주목해야 할 트렌드</h2></div><p>2026 F/W 시즌의 무드와 실루엣을<br>먼저 살펴보세요.</p></div>
+<div class="trend-grid">
+ <article class="trend-card"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&q=85" alt="미니멀 테일러링"><div><span>01 / QUIET LUXURY</span><h3>절제된 테일러링</h3><p>차콜·초콜릿 톤, 구조적인 재킷과 와이드 팬츠</p></div></article>
+ <article class="trend-card"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=85" alt="가을 겨울 스트리트 패션"><div><span>02 / MODERN LAYERS</span><h3>레이어드 실루엣</h3><p>소재의 대비와 자연스러운 볼륨감</p></div></article>
+ <article class="trend-card"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&q=85" alt="스트리트 스타일"><div><span>03 / COLOR ACCENT</span><h3>포인트 컬러</h3><p>버건디·아이스 블루·파인 그린으로 완성</p></div></article>
+</div><p class="source-note">시즌 트렌드 참고: 2026 F/W 런웨이 컬러 및 패션 리포트 기반의 스타일 큐레이션</p></section>
+<section class="analysis-section" id="analysis"><div class="section-wrap"><div class="section-head"><div><p class="eyebrow">THE PERSONAL FIT / 02</p><h2>당신을 위한 스타일 진단</h2></div><p>사진과 간단한 선택으로<br>나에게 어울리는 코디를 찾아보세요.</p></div>
+<div class="steps"><span class="active">01 <b>사진 등록</b></span><i></i><span>02 <b>컬러 & 이미지</b></span><i></i><span>03 <b>체형 & 취향</b></span><i></i><span>04 <b>추천 결과</b></span></div>
+<form id="stylist-form">
+<div class="form-grid">
+ <section class="panel upload-panel"><div class="panel-title"><span>01</span><div><h3>나의 사진 등록</h3><p>얼굴과 전신 사진을 각각 등록해 주세요.</p></div></div>
+ <div class="upload-row"><label class="upload-box" for="facePhoto"><input type="file" id="facePhoto" accept="image/*"><span class="upload-icon">＋</span><b>얼굴 사진</b><small>정면 · 밝은 조명 권장</small><img id="facePreview" alt="얼굴 사진 미리보기"></label>
+ <label class="upload-box" for="bodyPhoto"><input type="file" id="bodyPhoto" accept="image/*"><span class="upload-icon">＋</span><b>전신 사진</b><small>몸의 실루엣이 보이도록</small><img id="bodyPreview" alt="전신 사진 미리보기"></label></div><p class="privacy-note">🔒 사진은 이 화면의 미리보기에만 사용되며 서버로 전송되지 않습니다.</p></section>
+ <section class="panel"><div class="panel-title"><span>02</span><div><h3>퍼스널 컬러</h3><p>피부의 온도감과 대비를 바탕으로 선택해 주세요.</p></div></div>
+ <div class="choice-grid four"><label><input type="radio" name="color" value="봄 웜톤"><span class="swatches"><i style="background:#f4b36b"></i><i style="background:#f5d58b"></i><i style="background:#e98978"></i></span><b>봄 웜톤</b><small>맑고 생기 있는 색</small></label><label><input type="radio" name="color" value="여름 쿨톤"><span class="swatches"><i style="background:#c5b5d7"></i><i style="background:#9eb9c9"></i><i style="background:#d9aeb8"></i></span><b>여름 쿨톤</b><small>부드럽고 차분한 색</small></label><label><input type="radio" name="color" value="가을 웜톤"><span class="swatches"><i style="background:#a66a43"></i><i style="background:#9b8754"></i><i style="background:#b96d4b"></i></span><b>가을 웜톤</b><small>깊고 따뜻한 색</small></label><label><input type="radio" name="color" value="겨울 쿨톤"><span class="swatches"><i style="background:#263b65"></i><i style="background:#9d2948"></i><i style="background:#242424"></i></span><b>겨울 쿨톤</b><small>선명하고 대비감 있는 색</small></label></div>
+ <div class="sub-question"><label for="undertone">피부 톤을 잘 모르겠다면</label><select id="undertone" name="undertone"><option value="">선택 안 함</option><option>노란 기가 도는 편</option><option>핑크 기가 도는 편</option><option>잘 모르겠음</option></select></div></section>
+ <section class="panel"><div class="panel-title"><span>03</span><div><h3>얼굴 이미지 & 분위기</h3><p>얼굴형과 원하는 분위기를 골라주세요.</p></div></div>
+ <label class="field-label">얼굴형</label><div class="choice-grid"><label><input type="radio" name="face" value="둥근형"><b>둥근형</b></label><label><input type="radio" name="face" value="계란형"><b>계란형</b></label><label><input type="radio" name="face" value="각진형"><b>각진형</b></label><label><input type="radio" name="face" value="긴형"><b>긴형</b></label><label><input type="radio" name="face" value="하트형"><b>하트형</b></label></div>
+ <label class="field-label">원하는 이미지</label><div class="choice-grid"><label><input type="radio" name="vibe" value="러블리"><b>♡ 러블리</b></label><label><input type="radio" name="vibe" value="시크"><b>✦ 시크</b></label><label><input type="radio" name="vibe" value="청순"><b>❀ 청순</b></label><label><input type="radio" name="vibe" value="힙한 스트릿"><b>⚡ 스트릿</b></label><label><input type="radio" name="vibe" value="미니멀"><b>◇ 미니멀</b></label></div></section>
+ <section class="panel"><div class="panel-title"><span>04</span><div><h3>체형 & 스타일 취향</h3><p>편안하고 자신 있는 핏을 추천할게요.</p></div></div>
+ <label class="field-label">체형</label><div class="choice-grid"><label><input type="radio" name="body" value="삼각형"><b>삼각형</b><small>하체 볼륨이 있는 편</small></label><label><input type="radio" name="body" value="역삼각형"><b>역삼각형</b><small>상체가 발달한 편</small></label><label><input type="radio" name="body" value="직사각형"><b>직사각형</b><small>허리 굴곡이 적은 편</small></label><label><input type="radio" name="body" value="모래시계형"><b>모래시계형</b><small>허리 굴곡이 있는 편</small></label><label><input type="radio" name="body" value="둥근형"><b>둥근형</b><small>중심부 볼륨이 있는 편</small></label></div>
+ <div class="sub-question"><label for="fit">선호하는 핏</label><select id="fit" name="fit"><option>편안한 오버핏</option><option>깔끔한 정핏</option><option>슬림핏</option><option>상·하의 밸런스핏</option></select></div>
+ <div class="sub-question"><label for="occasion">주로 입을 상황</label><select id="occasion" name="occasion"><option>데일리 / 학교</option><option>데이트</option><option>출근 / 면접</option><option>모임 / 특별한 날</option></select></div>
+ </section>
+</div><button class="submit-btn" type="submit">내 스타일 분석하고 코디 추천받기 <span>↗</span></button></form>
+<div id="results" class="results" aria-live="polite" hidden></div>
+</div></section>
+<section class="about-section section-wrap" id="about"><p class="eyebrow">STYLE IS PERSONAL</p><h2>유행을 따라가기보다,<br><em>나에게 어울리는 유행</em>을 입어요.</h2><p>JSH Style Atelier는 트렌드 큐레이션과 사용자가 선택한 퍼스널 정보를 연결해 스타일 탐색을 돕는 AI 패션 스타일리스트 프로토타입입니다.</p></section>
+</main><footer><span>JSH STYLE ATELIER</span><span>Designed for your own style · 2026</span></footer>
+<script src="app.js"></script></body></html>
