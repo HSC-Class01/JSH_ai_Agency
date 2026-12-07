@@ -14,11 +14,31 @@ form.addEventListener('submit',e=>{
  const bodyText=bodyAdvice[body]||'체형은 사진 한 장만으로 단정하지 않아요. 편안하게 느끼는 핏과 원하는 실루엣을 기준으로 선택해 주세요.';
  const baseLook=body==='삼각형'?'밝은 니트 + 구조적인 숏 재킷 + 세미와이드 슬랙스':body==='역삼각형'?'심플한 브이넥 톱 + 플리츠 와이드 팬츠 + 롱 코트':body==='직사각형'?'허리선 잡힌 재킷 + 이너 톤온톤 + 하이웨이스트 팬츠':body==='모래시계형'?'랩 니트 + 테일러드 팬츠 + 허리선이 보이는 코트':'오픈 칼라 니트 + 스트레이트 팬츠 + 롱라인 아우터';
  const looks={
-  '러블리':{hero:['photo-1483985988355-763728e1935b','로맨틱 데일리 룩'],one:'부드러운 니트 + 플레어 스커트',two:'가디건 + 데님 + 발레 플랫'},
-  '시크':{hero:['photo-1539109136881-3be0616acf4b','모던 시크 룩'],one:'테일러드 재킷 + 슬랙스',two:'롱 코트 + 모노톤 이너'},
-  '청순':{hero:['photo-1529139574466-a303027c1d8b','소프트 클래식 룩'],one:'톤온톤 니트 + 롱 스커트',two:'셔츠 + 스트레이트 데님'},
-  '힙한 스트릿':{hero:['photo-1529139574466-a303027c1d8b','캐주얼 스트릿 룩'],one:'오버핏 재킷 + 와이드 데님',two:'후디 레이어드 + 카고 팬츠'},
-  '미니멀':{hero:['photo-1539109136881-3be0616acf4b','미니멀 테일러링 룩'],one:'베이직 셔츠 + 와이드 슬랙스',two:'니트 + 롱 코트 + 로퍼'}
+  '러블리':[
+   {photo:'photo-1483985988355-763728e1935b',label:'01 / SOFT FEMININE',title:'로맨틱 데일리',desc:'크림 가디건 + 플레어 스커트 + 메리제인'},
+   {photo:'photo-1515886657613-9f3515b0c78f',label:'02 / LIGHT LAYERING',title:'가벼운 레이어드',desc:'파스텔 니트 + 하늘하늘한 롱스커트'},
+   {photo:'photo-1490481651871-ab68de25d43d',label:'03 / WEEKEND DATE',title:'주말 데이트 룩',desc:'리본 블라우스 + A라인 스커트 + 플랫슈즈'}
+  ],
+  '시크':[
+   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 재킷 + 스트레이트 슬랙스'},
+   {photo:'photo-1529139574466-a303027c1d8b',label:'02 / CITY MONOCHROME',title:'시티 모노톤',desc:'블랙 톱 + 롱 코트 + 앵클부츠'},
+   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 포인트',desc:'미니멀 원피스 + 슬림한 가죽 액세서리'}
+  ],
+  '청순':[
+   {photo:'photo-1529139574466-a303027c1d8b',label:'01 / SOFT CLASSIC',title:'소프트 클래식',desc:'아이보리 니트 + 롱 스커트'},
+   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / CLEAN LAYER',title:'클린 레이어드',desc:'화이트 셔츠 + 라이트 데님'},
+   {photo:'photo-1515886657613-9f3515b0c78f',label:'03 / FRESH DAY',title:'산뜻한 외출 룩',desc:'파스텔 카디건 + 플리츠 스커트'}
+  ],
+  '힙한 스트릿':[
+   {photo:'photo-1529139574466-a303027c1d8b',label:'01 / STREET MIX',title:'스트릿 믹스',desc:'오버핏 재킷 + 와이드 데님 + 스니커즈'},
+   {photo:'photo-1515886657613-9f3515b0c78f',label:'02 / URBAN LAYER',title:'어반 레이어드',desc:'그래픽 티셔츠 + 카고 팬츠 + 볼캡'},
+   {photo:'photo-1483985988355-763728e1935b',label:'03 / OFF-DUTY',title:'오프 듀티 룩',desc:'후디 + 루즈핏 팬츠 + 크로스백'}
+  ],
+  '미니멀':[
+   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / CLEAN TAILORING',title:'클린 테일러링',desc:'베이직 셔츠 + 와이드 슬랙스'},
+   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / QUIET LAYER',title:'차분한 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
+   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'}
+  ]
  };
  const selected=looks[vibe]||looks['미니멀'];
  const img=(id)=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=900&q=85';
@@ -28,12 +48,10 @@ form.addEventListener('submit',e=>{
  <p class="eyebrow">YOUR PERSONAL STYLE REPORT</p><h3>당신을 위한 스타일 제안</h3>
  <div class="result-columns"><div class="result-block"><h4>01. 퍼스널 컬러 · ${color}</h4><p>${colorText}</p><h4>02. 얼굴 이미지 · ${face}</h4><p>${faceText}</p></div>
  <div class="result-block"><h4>03. 체형 밸런스 · ${body}</h4><p>${bodyText}</p><h4>04. 추천 코디</h4><p><b>${baseLook}</b><br>선호 핏: ${fit}<br>착용 상황: ${occasion}<br>원하는 분위기: ${vibe}</p></div></div>
- <section class="lookbook"><div class="lookbook-heading"><div><p class="eyebrow">YOUR LOOKBOOK / 03</p><h4>이런 룩은 어때요?</h4></div><p>선택한 분위기를 참고한<br>스타일 이미지 3가지</p></div>
+ <section class="lookbook"><div class="lookbook-heading"><div><p class="eyebrow">YOUR LOOKBOOK / 03</p><h4>${vibe} 무드로 완성한 3가지 룩</h4></div><p>서로 다른 사진으로 보는<br>하나의 스타일 방향</p></div>
  <div class="look-grid">
- <article class="look-card featured"><img src="${img(selected.hero[0])}" alt="${selected.hero[1]}" loading="lazy"><div><span>01 / SIGNATURE LOOK · ${vibe}</span><h5>${selected.hero[1]}</h5><p>${baseLook}</p></div></article>
- <article class="look-card"><img src="${img('photo-1529139574466-a303027c1d8b')}" alt="캐주얼 레이어드 패션 룩" loading="lazy"><div><span>02 / DAILY CASUAL</span><h5>편안한 데일리 룩</h5><p>${selected.one}</p></div></article>
- <article class="look-card"><img src="${img('photo-1483985988355-763728e1935b')}" alt="감각적인 스트리트 패션 룩" loading="lazy"><div><span>03 / POINT STYLING</span><h5>분위기를 살리는 포인트 룩</h5><p>${selected.two}</p></div></article>
- </div><p class="lookbook-note">이미지는 코디 분위기를 보여주는 참고용 에디토리얼 사진이며, 실제 구매 상품이나 사용자의 사진을 합성한 결과는 아닙니다.</p></section>
+ ${selected.map((look,i)=>`<article class="look-card"><img src="${img(look.photo)}" alt="${look.title} 패션 스타일 참고 이미지" loading="lazy"><div><span>${look.label}</span><h5>${look.title}</h5><p>${look.desc}</p></div></article>`).join('')}
+ </div><p class="lookbook-note">세 사진은 선택한 분위기 안에서 서로 다른 코디 아이디어를 보여주는 참고용 이미지입니다. 실제 구매 상품이나 사용자 사진을 합성한 결과는 아닙니다.</p></section>
  <div style="margin-top:18px"><span class="result-tag">2026 F/W</span><span class="result-tag">PERSONAL FIT</span><span class="result-tag">STYLE EDIT</span></div>
  <p class="privacy-note">안내: 현재 버전은 사용자가 선택한 항목을 바탕으로 한 규칙 기반 스타일 제안입니다. 사진 속 얼굴·체형을 자동 판독하거나 실제 AI 모델이 이미지를 분석한 결과는 아닙니다. 정확한 자동 분석을 위해서는 별도의 비전 AI 백엔드 연결이 필요합니다.</p>`;
  result.scrollIntoView({behavior:'smooth',block:'start'});
