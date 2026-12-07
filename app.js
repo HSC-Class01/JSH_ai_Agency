@@ -1,2 +1,40 @@
-const previews=[['facePhoto','facePreview'],['bodyPhoto','bodyPreview']];previews.forEach(([inputId,imgId])=>{const input=document.getElementById(inputId),img=document.getElementById(imgId);input.addEventListener('change',()=>{const file=input.files&&input.files[0];if(!file)return;if(!file.type.startsWith('image/')){alert('이미지 파일을 선택해 주세요.');return;}img.src=URL.createObjectURL(file);input.closest('.upload-box').classList.add('has-image');});});
-const form=document.getElementById('stylist-form');form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);const get=k=>data.get(k);const color=get('color')||'퍼스널 컬러 미선택',face=get('face')||'얼굴형 미선택',vibe=get('vibe')||'미니멀',body=get('body')||'체형 미선택',fit=get('fit'),occasion=get('occasion');const colorAdvice={'봄 웜톤':'아이보리, 피치, 코랄, 따뜻한 베이지를 얼굴 가까이에 배치해 생기를 살려보세요.','여름 쿨톤':'라벤더, 소프트 블루, 로즈 핑크, 쿨 그레이처럼 부드러운 색을 추천해요.','가을 웜톤':'카멜, 초콜릿, 올리브, 테라코타 등 깊이 있는 어스 톤을 활용해 보세요.','겨울 쿨톤':'블랙, 퓨어 화이트, 버건디, 네이비처럼 선명한 대비를 살려보세요.'};const faceAdvice={'둥근형':'브이넥과 세로 절개, 길게 떨어지는 재킷으로 시선을 자연스럽게 세로로 연결해 보세요.','계란형':'대부분의 넥라인과 안경·액세서리 형태를 폭넓게 시도하기 좋아요.','각진형':'라운드 넥, 부드러운 소재, 곡선형 액세서리로 인상을 유연하게 연출해 보세요.','긴형':'보트넥·카라 디테일과 가로 방향의 레이어드로 균형을 만들어 보세요.','하트형':'스퀘어넥이나 부드러운 라운드넥, 하체에 자연스러운 볼륨을 더한 균형을 추천해요.'};const bodyAdvice={'삼각형':'상체에 밝은 컬러·카라·숄더 디테일을 더하고 하의는 스트레이트 또는 세미와이드로 매끄럽게 연결해 보세요.','역삼각형':'상체는 심플한 톤과 부드러운 어깨선, 하체는 와이드 팬츠나 플리츠로 볼륨 밸런스를 맞춰보세요.','직사각형':'벨트·랩 디자인·크롭 재킷으로 허리선을 만들고 상하의 소재를 달리해 입체감을 더해 보세요.','모래시계형':'허리선을 살리는 랩 톱, 테일러드 재킷, 하이웨이스트 하의로 균형 있는 실루엣을 강조해 보세요.','둥근형':'몸을 조이지 않는 브이넥과 오픈형 아우터, 세로로 흐르는 원단으로 편안한 라인을 만들어 보세요.'};const colorText=colorAdvice[color]||'창가의 자연광에서 흰색과 아이보리 천을 번갈아 얼굴 아래 대보고 피부가 맑아 보이는 쪽을 확인해 보세요.';const faceText=faceAdvice[face]||'얼굴형은 사진 각도와 헤어스타일에 따라 달라 보일 수 있어요. 직접 선택한 얼굴형을 기준으로 스타일링해요.';const bodyText=bodyAdvice[body]||'체형은 사진 한 장만으로 단정하지 않아요. 편안하게 느끼는 핏과 원하는 실루엣을 기준으로 선택해 주세요.';const look=body==='삼각형'?'밝은 니트 + 구조적인 숏 재킷 + 세미와이드 슬랙스':body==='역삼각형'?'심플한 브이넥 톱 + 플리츠 와이드 팬츠 + 롱 코트':body==='직사각형'?'허리선 잡힌 재킷 + 이너 톤온톤 + 하이웨이스트 팬츠':body==='모래시계형'?'랩 니트 + 테일러드 팬츠 + 허리선이 보이는 코트':'오픈 칼라 니트 + 스트레이트 팬츠 + 롱라인 아우터';const result=document.getElementById('results');result.hidden=false;result.innerHTML=`<p class="eyebrow">YOUR PERSONAL STYLE REPORT</p><h3>당신을 위한 스타일 제안</h3><div class="result-columns"><div class="result-block"><h4>01. 퍼스널 컬러 · ${color}</h4><p>${colorText}</p><h4>02. 얼굴 이미지 · ${face}</h4><p>${faceText}</p></div><div class="result-block"><h4>03. 체형 밸런스 · ${body}</h4><p>${bodyText}</p><h4>04. 추천 코디</h4><p><b>${look}</b><br>선호 핏: ${fit}<br>착용 상황: ${occasion}<br>원하는 분위기: ${vibe}</p></div></div><div style="margin-top:18px"><span class="result-tag">2026 F/W</span><span class="result-tag">PERSONAL FIT</span><span class="result-tag">STYLE EDIT</span></div><p class="privacy-note">안내: 현재 버전은 사용자가 선택한 항목을 바탕으로 한 규칙 기반 스타일 제안입니다. 사진 속 얼굴·체형을 자동 판독하거나 실제 AI 모델이 분석한 결과는 아닙니다. 정확한 자동 분석을 위해서는 별도의 비전 AI 백엔드 연결이 필요합니다.</p>`;result.scrollIntoView({behavior:'smooth',block:'start'});});
+const previews=[['facePhoto','facePreview'],['bodyPhoto','bodyPreview']];
+previews.forEach(([inputId,imgId])=>{const input=document.getElementById(inputId),img=document.getElementById(imgId);input.addEventListener('change',()=>{const file=input.files&&input.files[0];if(!file)return;if(!file.type.startsWith('image/')){alert('이미지 파일을 선택해 주세요.');return;}img.src=URL.createObjectURL(file);input.closest('.upload-box').classList.add('has-image');});});
+
+const form=document.getElementById('stylist-form');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const data=new FormData(form),get=k=>data.get(k);
+ const color=get('color')||'퍼스널 컬러 미선택',face=get('face')||'얼굴형 미선택',vibe=get('vibe')||'미니멀',body=get('body')||'체형 미선택',fit=get('fit'),occasion=get('occasion');
+ const colorAdvice={'봄 웜톤':'아이보리, 피치, 코랄, 따뜻한 베이지를 얼굴 가까이에 배치해 생기를 살려보세요.','여름 쿨톤':'라벤더, 소프트 블루, 로즈 핑크, 쿨 그레이처럼 부드러운 색을 추천해요.','가을 웜톤':'카멜, 초콜릿, 올리브, 테라코타 등 깊이 있는 어스 톤을 활용해 보세요.','겨울 쿨톤':'블랙, 퓨어 화이트, 버건디, 네이비처럼 선명한 대비를 살려보세요.'};
+ const faceAdvice={'둥근형':'브이넥과 세로 절개, 길게 떨어지는 재킷으로 시선을 자연스럽게 세로로 연결해 보세요.','계란형':'대부분의 넥라인과 안경·액세서리 형태를 폭넓게 시도하기 좋아요.','각진형':'라운드 넥, 부드러운 소재, 곡선형 액세서리로 인상을 유연하게 연출해 보세요.','긴형':'보트넥·카라 디테일과 가로 방향의 레이어드로 균형을 만들어 보세요.','하트형':'스퀘어넥이나 부드러운 라운드넥, 하체에 자연스러운 볼륨을 더한 균형을 추천해요.'};
+ const bodyAdvice={'삼각형':'상체에 밝은 컬러·카라·숄더 디테일을 더하고 하의는 스트레이트 또는 세미와이드로 매끄럽게 연결해 보세요.','역삼각형':'상체는 심플한 톤과 부드러운 어깨선, 하체는 와이드 팬츠나 플리츠로 볼륨 밸런스를 맞춰보세요.','직사각형':'벨트·랩 디자인·크롭 재킷으로 허리선을 만들고 상하의 소재를 달리해 입체감을 더해 보세요.','모래시계형':'허리선을 살리는 랩 톱, 테일러드 재킷, 하이웨이스트 하의로 균형 있는 실루엣을 강조해 보세요.','둥근형':'몸을 조이지 않는 브이넥과 오픈형 아우터, 세로로 흐르는 원단으로 편안한 라인을 만들어 보세요.'};
+ const colorText=colorAdvice[color]||'창가의 자연광에서 흰색과 아이보리 천을 번갈아 얼굴 아래 대보고 피부가 맑아 보이는 쪽을 확인해 보세요.';
+ const faceText=faceAdvice[face]||'얼굴형은 사진 각도와 헤어스타일에 따라 달라 보일 수 있어요. 직접 선택한 얼굴형을 기준으로 스타일링해요.';
+ const bodyText=bodyAdvice[body]||'체형은 사진 한 장만으로 단정하지 않아요. 편안하게 느끼는 핏과 원하는 실루엣을 기준으로 선택해 주세요.';
+ const baseLook=body==='삼각형'?'밝은 니트 + 구조적인 숏 재킷 + 세미와이드 슬랙스':body==='역삼각형'?'심플한 브이넥 톱 + 플리츠 와이드 팬츠 + 롱 코트':body==='직사각형'?'허리선 잡힌 재킷 + 이너 톤온톤 + 하이웨이스트 팬츠':body==='모래시계형'?'랩 니트 + 테일러드 팬츠 + 허리선이 보이는 코트':'오픈 칼라 니트 + 스트레이트 팬츠 + 롱라인 아우터';
+ const looks={
+  '러블리':{hero:['photo-1483985988355-763728e1935b','로맨틱 데일리 룩'],one:'부드러운 니트 + 플레어 스커트',two:'가디건 + 데님 + 발레 플랫'},
+  '시크':{hero:['photo-1539109136881-3be0616acf4b','모던 시크 룩'],one:'테일러드 재킷 + 슬랙스',two:'롱 코트 + 모노톤 이너'},
+  '청순':{hero:['photo-1529139574466-a303027c1d8b','소프트 클래식 룩'],one:'톤온톤 니트 + 롱 스커트',two:'셔츠 + 스트레이트 데님'},
+  '힙한 스트릿':{hero:['photo-1529139574466-a303027c1d8b','캐주얼 스트릿 룩'],one:'오버핏 재킷 + 와이드 데님',two:'후디 레이어드 + 카고 팬츠'},
+  '미니멀':{hero:['photo-1539109136881-3be0616acf4b','미니멀 테일러링 룩'],one:'베이직 셔츠 + 와이드 슬랙스',two:'니트 + 롱 코트 + 로퍼'}
+ };
+ const selected=looks[vibe]||looks['미니멀'];
+ const img=(id)=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=900&q=85';
+ const result=document.getElementById('results');
+ result.hidden=false;
+ result.innerHTML=`
+ <p class="eyebrow">YOUR PERSONAL STYLE REPORT</p><h3>당신을 위한 스타일 제안</h3>
+ <div class="result-columns"><div class="result-block"><h4>01. 퍼스널 컬러 · ${color}</h4><p>${colorText}</p><h4>02. 얼굴 이미지 · ${face}</h4><p>${faceText}</p></div>
+ <div class="result-block"><h4>03. 체형 밸런스 · ${body}</h4><p>${bodyText}</p><h4>04. 추천 코디</h4><p><b>${baseLook}</b><br>선호 핏: ${fit}<br>착용 상황: ${occasion}<br>원하는 분위기: ${vibe}</p></div></div>
+ <section class="lookbook"><div class="lookbook-heading"><div><p class="eyebrow">YOUR LOOKBOOK / 03</p><h4>이런 룩은 어때요?</h4></div><p>선택한 분위기를 참고한<br>스타일 이미지 3가지</p></div>
+ <div class="look-grid">
+ <article class="look-card featured"><img src="${img(selected.hero[0])}" alt="${selected.hero[1]}" loading="lazy"><div><span>01 / SIGNATURE LOOK · ${vibe}</span><h5>${selected.hero[1]}</h5><p>${baseLook}</p></div></article>
+ <article class="look-card"><img src="${img('photo-1529139574466-a303027c1d8b')}" alt="캐주얼 레이어드 패션 룩" loading="lazy"><div><span>02 / DAILY CASUAL</span><h5>편안한 데일리 룩</h5><p>${selected.one}</p></div></article>
+ <article class="look-card"><img src="${img('photo-1483985988355-763728e1935b')}" alt="감각적인 스트리트 패션 룩" loading="lazy"><div><span>03 / POINT STYLING</span><h5>분위기를 살리는 포인트 룩</h5><p>${selected.two}</p></div></article>
+ </div><p class="lookbook-note">이미지는 코디 분위기를 보여주는 참고용 에디토리얼 사진이며, 실제 구매 상품이나 사용자의 사진을 합성한 결과는 아닙니다.</p></section>
+ <div style="margin-top:18px"><span class="result-tag">2026 F/W</span><span class="result-tag">PERSONAL FIT</span><span class="result-tag">STYLE EDIT</span></div>
+ <p class="privacy-note">안내: 현재 버전은 사용자가 선택한 항목을 바탕으로 한 규칙 기반 스타일 제안입니다. 사진 속 얼굴·체형을 자동 판독하거나 실제 AI 모델이 이미지를 분석한 결과는 아닙니다. 정확한 자동 분석을 위해서는 별도의 비전 AI 백엔드 연결이 필요합니다.</p>`;
+ result.scrollIntoView({behavior:'smooth',block:'start'});
+});
