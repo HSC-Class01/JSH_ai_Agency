@@ -21,3 +21,22 @@
  .look-card:last-child{grid-column:1/-1}
  .look-card:last-child img{height:280px}
 }
+
+
+/* Refined editorial cover and trend imagery */
+.hero-visual{height:500px;overflow:visible;padding:0 10px 10px 0}
+.hero-visual>img{display:block;object-fit:cover;object-position:center 24%;border:10px solid #fbfaf7;box-shadow:0 18px 48px #30271d12;outline:1px solid #e7e0d6}
+.floating-card{left:-28px;bottom:28px;min-width:205px;border:1px solid #eee7dc}
+.trend-grid{gap:22px}
+.trend-card{overflow:hidden;background:#fbfaf7;border:1px solid #e9e3da;transition:transform .25s ease,box-shadow .25s ease}
+.trend-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #30271d0d}
+.trend-card img{height:350px;object-fit:cover;object-position:center 28%;filter:saturate(.88);transition:transform .45s ease}
+.trend-card:hover img{transform:scale(1.025)}
+.trend-card div{padding:21px 22px 25px}
+.trend-card h3{letter-spacing:-.4px}
+@media(max-width:760px){
+ .hero-visual{height:390px;padding:0 7px 7px 0}
+ .hero-visual>img{border-width:7px}
+ .floating-card{left:-12px}
+ .trend-card img{height:320px}
+}
