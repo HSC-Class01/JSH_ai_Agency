@@ -15,29 +15,29 @@ form.addEventListener('submit',e=>{
  const baseLook=body==='삼각형'?'밝은 니트 + 구조적인 숏 재킷 + 세미와이드 슬랙스':body==='역삼각형'?'심플한 브이넥 톱 + 플리츠 와이드 팬츠 + 롱 코트':body==='직사각형'?'허리선 잡힌 재킷 + 이너 톤온톤 + 하이웨이스트 팬츠':body==='모래시계형'?'랩 니트 + 테일러드 팬츠 + 허리선이 보이는 코트':'오픈 칼라 니트 + 스트레이트 팬츠 + 롱라인 아우터';
  const looks={
   '러블리':[
-   {photo:'photo-1483985988355-763728e1935b',label:'01 / SOFT FEMININE',title:'로맨틱 데일리',desc:'크림 가디건 + 플레어 스커트 + 메리제인'},
-   {photo:'photo-1515886657613-9f3515b0c78f',label:'02 / LIGHT LAYERING',title:'가벼운 레이어드',desc:'파스텔 니트 + 하늘하늘한 롱스커트'},
-   {photo:'photo-1490481651871-ab68de25d43d',label:'03 / WEEKEND DATE',title:'주말 데이트 룩',desc:'리본 블라우스 + A라인 스커트 + 플랫슈즈'}
+   {photo:'photo-1515886657613-9f3515b0c78f',label:'01 / SOFT FEMININE',title:'로맨틱 데이트 룩',desc:'파스텔 니트 + 플레어 스커트 + 메리제인'},
+   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / ROMANTIC LAYER',title:'플로럴 레이어드',desc:'플라워 디테일 블라우스 + 하늘하늘한 스커트'},
+   {photo:'photo-1525507119028-ed4c629a60a3',label:'03 / SWEET WEEKEND',title:'스위트 주말 룩',desc:'리본 포인트 톱 + 부드러운 실루엣 + 플랫슈즈'}
   ],
   '시크':[
-   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 재킷 + 스트레이트 슬랙스'},
-   {photo:'photo-1529139574466-a303027c1d8b',label:'02 / CITY MONOCHROME',title:'시티 모노톤',desc:'블랙 톱 + 롱 코트 + 앵클부츠'},
-   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 포인트',desc:'미니멀 원피스 + 슬림한 가죽 액세서리'}
+   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 블랙 재킷 + 스트레이트 슬랙스'},
+   {photo:'photo-1509631179647-0177331693ae',label:'02 / CITY MONOCHROME',title:'시티 모노크롬',desc:'차콜 톱 + 롱 아우터 + 앵클부츠'},
+   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 시크',desc:'슬림한 원피스 + 미니멀 가죽 액세서리'}
   ],
   '청순':[
-   {photo:'photo-1529139574466-a303027c1d8b',label:'01 / SOFT CLASSIC',title:'소프트 클래식',desc:'아이보리 니트 + 롱 스커트'},
-   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / CLEAN LAYER',title:'클린 레이어드',desc:'화이트 셔츠 + 라이트 데님'},
-   {photo:'photo-1515886657613-9f3515b0c78f',label:'03 / FRESH DAY',title:'산뜻한 외출 룩',desc:'파스텔 카디건 + 플리츠 스커트'}
+   {photo:'photo-1551232864-3f0890e580d9',label:'01 / PURE & SOFT',title:'퓨어 소프트 룩',desc:'아이보리 니트 + 깨끗한 라인의 스커트'},
+   {photo:'photo-1544441893-675973e31985',label:'02 / CLEAN LAYER',title:'클린 레이어드',desc:'화이트 셔츠 + 라이트 톤 데님'},
+   {photo:'photo-1566206091558-7f218b696731',label:'03 / FRESH DAY',title:'프레시 데이 룩',desc:'소프트 컬러 카디건 + 플리츠 스커트'}
   ],
   '힙한 스트릿':[
    {photo:'photo-1529139574466-a303027c1d8b',label:'01 / STREET MIX',title:'스트릿 믹스',desc:'오버핏 재킷 + 와이드 데님 + 스니커즈'},
-   {photo:'photo-1515886657613-9f3515b0c78f',label:'02 / URBAN LAYER',title:'어반 레이어드',desc:'그래픽 티셔츠 + 카고 팬츠 + 볼캡'},
-   {photo:'photo-1483985988355-763728e1935b',label:'03 / OFF-DUTY',title:'오프 듀티 룩',desc:'후디 + 루즈핏 팬츠 + 크로스백'}
+   {photo:'photo-1551028719-00167b16eac5',label:'02 / URBAN EDGE',title:'어반 엣지',desc:'레더 재킷 + 카고 팬츠 + 볼드 액세서리'},
+   {photo:'photo-1543076447-215ad9ba6923',label:'03 / OFF-DUTY',title:'오프 듀티 스트릿',desc:'그래픽 티셔츠 + 루즈핏 팬츠 + 볼캡'}
   ],
   '미니멀':[
-   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / CLEAN TAILORING',title:'클린 테일러링',desc:'베이직 셔츠 + 와이드 슬랙스'},
-   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / QUIET LAYER',title:'차분한 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
-   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'}
+   {photo:'photo-1594633312681-425c7b97ccd1',label:'01 / CLEAN ESSENTIAL',title:'클린 에센셜',desc:'베이직 셔츠 + 와이드 슬랙스'},
+   {photo:'photo-1539533018447-63fcce2678e3',label:'02 / QUIET LAYER',title:'콰이어트 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
+   {photo:'photo-1515377905703-c4788e51af15',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'}
   ]
  };
  const selected=looks[vibe]||looks['미니멀'];
