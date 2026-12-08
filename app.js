@@ -30,9 +30,9 @@ form.addEventListener('submit',e=>{
    {photo:'photo-1566206091558-7f218b696731',label:'03 / FRESH DAY',title:'프레시 데이 룩',desc:'소프트 컬러 카디건 + 플리츠 스커트'}
   ],
   '힙한 스트릿':[
-   {photo:'photo-1529139574466-a303027c1d8b',label:'01 / STREET MIX',title:'스트릿 믹스',desc:'오버핏 재킷 + 와이드 데님 + 스니커즈'},
-   {photo:'photo-1551028719-00167b16eac5',label:'02 / URBAN EDGE',title:'어반 엣지',desc:'레더 재킷 + 카고 팬츠 + 볼드 액세서리'},
-   {photo:'photo-1543076447-215ad9ba6923',label:'03 / OFF-DUTY',title:'오프 듀티 스트릿',desc:'그래픽 티셔츠 + 루즈핏 팬츠 + 볼캡'}
+   {photo:'https://cdn.mos.cms.futurecdn.net/whowhatwear/posts/283892/street-style-trends-2020-283892-1574121941094-image.jpg',label:'01 / STREET TAILORING',title:'블루 스트릿 셋업',desc:'오버핏 파스텔 재킷 + 와이드 팬츠 + 스니커즈'},
+   {photo:'https://star-tex.ru/media/attachments/file_3C6sD9g.jpg',label:'02 / PASTEL LAYER',title:'파스텔 어반 레이어',desc:'루즈 니트 + 레이어드 원피스 + 와이드 팬츠'},
+   {photo:'https://hips.hearstapps.com/hmg-prod/images/ed538b37-8491-401a-b481-f787f22e364a.jpeg?crop=0.933xw%3A0.828xh%3B0.0376xw%2C0.172xh&resize=980%3A%2A',label:'03 / OFF-DUTY',title:'소프트 오프 듀티',desc:'파스텔 스웨트셔츠 + 레이어드 스커트 + 데님'}
   ],
   '미니멀':[
    {photo:'photo-1594633312681-425c7b97ccd1',label:'01 / CLEAN ESSENTIAL',title:'클린 에센셜',desc:'베이직 셔츠 + 와이드 슬랙스'},
@@ -41,7 +41,7 @@ form.addEventListener('submit',e=>{
   ]
  };
  const selected=looks[vibe]||looks['미니멀'];
- const img=(id)=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=900&q=85';
+ const img=(id)=>id.startsWith('http')?id:'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=900&q=85';
  const result=document.getElementById('results');
  result.hidden=false;
  result.innerHTML=`
