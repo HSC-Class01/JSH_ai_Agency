@@ -15,34 +15,29 @@ form.addEventListener('submit',e=>{
  const baseLook=body==='삼각형'?'밝은 니트 + 구조적인 숏 재킷 + 세미와이드 슬랙스':body==='역삼각형'?'심플한 브이넥 톱 + 플리츠 와이드 팬츠 + 롱 코트':body==='직사각형'?'허리선 잡힌 재킷 + 이너 톤온톤 + 하이웨이스트 팬츠':body==='모래시계형'?'랩 니트 + 테일러드 팬츠 + 허리선이 보이는 코트':'오픈 칼라 니트 + 스트레이트 팬츠 + 롱라인 아우터';
  const looks={
   '러블리':[
-   {photo:'photo-1515886657613-9f3515b0c78f',label:'01 / SOFT FEMININE',title:'로맨틱 데이트 룩',desc:'파스텔 니트 + 플레어 스커트 + 메리제인'},
-   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / ROMANTIC LAYER',title:'플로럴 레이어드',desc:'플라워 블라우스 + 가벼운 레이어드 스커트'},
-   {photo:'photo-1525507119028-ed4c629a60a3',label:'03 / SWEET WEEKEND',title:'스위트 주말 룩',desc:'리본 디테일 톱 + 부드러운 실루엣'},
-
+   {photo:'https://www.stylen.co/public/uploads/2026/03/Pink-Floral-Midi-Dress-Outfit-Inspiration-for-a-Soft-Romantic-Day-Look.jpg',label:'01 / FLORAL DATE',title:'플로럴 데이트 드레스',desc:'핑크 플로럴 원피스 + 화이트 스트랩 샌들 + 미니 핸드백'},
+   {photo:'https://c.imgz.jp/641/59433641/59433641b_174_d_500.jpg',label:'02 / KNIT & LACE',title:'니트와 레이스 스커트',desc:'더스티 핑크 카디건 + 플로럴 레이스 스커트 + 앵클부츠'},
+   {photo:'https://romantic-fairytale.com/cdn/shop/files/20251028_155247.jpg?v=1761634671&width=548',label:'03 / VINTAGE ROMANCE',title:'빈티지 로맨틱 룩',desc:'플로럴 코르셋 원피스 + 레이스 핑크 카디건 + 발레 플랫'}
   ],
   '시크':[
-   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 재킷 + 스트레이트 슬랙스'},
-   {photo:'photo-1509631179647-0177331693ae',label:'02 / CITY MONOCHROME',title:'시티 모노크롬',desc:'차콜 톱 + 롱 아우터 + 앵클부츠'},
-   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 시크',desc:'슬림한 원피스 + 미니멀 액세서리'},
-
+   {photo:'https://www.ruxara.ru/upload/iblock/617/hwcq695kszfcv7ozz1n0sduoqkdwudfn.jpg',label:'01 / BLACK TAILORING',title:'블랙 테일러드 셋업',desc:'블랙 싱글 재킷 + 와이드 슬랙스 + 포인티드 힐'},
+   {photo:'https://media.vogue.co.uk/photos/67b481827aa58f32fbda3047/2%3A3/w_2560%2Cc_limit/GettyImages-1717473224.jpg',label:'02 / CITY MONOCHROME',title:'시티 모노크롬',desc:'블랙 롱 코트 + 블랙 셔츠 + 핀스트라이프 팬츠'},
+   {photo:'https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/Q76339s4.jpg?im=Resize%2Cwidth%3D750',label:'03 / EVENING SATIN',title:'이브닝 새틴 드레스',desc:'블랙 원숄더 새틴 드레스 + 미니 클러치 + 힐'}
   ],
   '청순':[
-   {photo:'photo-1551232864-3f0890e580d9',label:'01 / PURE & SOFT',title:'퓨어 소프트 룩',desc:'아이보리 니트 + 깨끗한 라인의 스커트'},
-   {photo:'photo-1544441893-675973e31985',label:'02 / CLEAN LAYER',title:'클린 레이어드',desc:'화이트 셔츠 + 라이트 톤 데님'},
-   {photo:'photo-1566206091558-7f218b696731',label:'03 / FRESH DAY',title:'프레시 데이 룩',desc:'소프트 컬러 카디건 + 플리츠 스커트'},
-
+   {photo:'https://sc3.locondo.jp/contents/commodity_image/PR/PR5779EW024452_1_l.jpg',label:'01 / PASTEL CARDIGAN',title:'소프트 블루 데일리',desc:'파스텔 블루 카디건 + 아이보리 플리츠 스커트 + 화이트 로퍼'},
+   {photo:'https://public.urbanasia.com/images/post/2022/02/10/1644476009-Cardigan-dan-denim-jeans-%28Pinterest-Fashion-Jackson%29.JPG',label:'02 / WHITE CARDIGAN',title:'화이트 카디건 데님',desc:'화이트 니트 카디건 + 라이트 블루 스트레이트 데님 + 베이지 숄더백'},
+   {photo:'https://levi.com.ph/cdn/shop/files/WT_001RP-0002_EAS_PS_ON_DA_38b4e219-b42c-49b0-af38-a1e1f095befe_860x945_crop_center.progressive.jpg?v=1737607268',label:'03 / SOFT BLOUSE',title:'화이트 블라우스 룩',desc:'핀턱 화이트 블라우스 + 하이웨이스트 라이트 데님'}
   ],
   '힙한 스트릿':[
-   {photo:'https://c.imgz.jp/192/89503192/89503192b_b_03_500.jpg',label:'01 / HOODIE & CARGO',title:'후디 카고 스트릿',desc:'오버핏 화이트 후디 + 블랙 카고 팬츠 + 스니커즈'},
-   {photo:'https://image.msscdn.net/thumbnails/snap/images/2024/11/04/35b7e126895e4184bbbd1a35521479e6.jpg?w=780',label:'02 / URBAN UTILITY',title:'어반 유틸리티 룩',desc:'브라운 오버핏 후디 + 올리브 와이드 카고 + 스니커즈'},
-   {photo:'https://assets.superbalistcdn.co.za/860x1252/filters%3Aquality%2875%29%3Aformat%28jpg%29/3213600/original.jpg',label:'03 / GRAPHIC STREET',title:'그래픽 후디 데일리',desc:'그래픽 집업 후디 + 루즈 데님 + 캐주얼 스니커즈'},
-
+   {photo:'https://cdn.shop-list.com/res/up/shoplist/shp/__thum370__/wego/WE23SP01-M0016/18.jpg',label:'01 / HOODIE & CARGO',title:'후디 카고 스트릿',desc:'화이트 오버핏 후디 + 올리브 카고 팬츠 + 스니커즈'},
+   {photo:'https://assets.superbalistcdn.co.za/860x1252/filters%3Aquality%2875%29%3Aformat%28jpg%29/3213600/original.jpg',label:'02 / GRAPHIC ZIP HOODIE',title:'그래픽 집업 스트릿',desc:'다크 그레이 그래픽 집업 후디 + 루즈 데님 + 스니커즈'},
+   {photo:'https://okprompt.in/uploads/posts/street-style-full-body-girl-with-oversized-hoodie-urban-fashion-look-fashion-photo-prompts-27.webp',label:'03 / OVERSIZED HOODIE',title:'오버핏 후디 카고 룩',desc:'올리브 오버핏 후디 + 브라운 카고 팬츠 + 화이트 스니커즈'}
   ],
   '미니멀':[
-   {photo:'photo-1594633312681-425c7b97ccd1',label:'01 / CLEAN ESSENTIAL',title:'클린 에센셜',desc:'베이직 셔츠 + 와이드 슬랙스'},
-   {photo:'photo-1539533018447-63fcce2678e3',label:'02 / QUIET LAYER',title:'콰이어트 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
-   {photo:'photo-1515377905703-c4788e51af15',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'},
-
+   {photo:'https://www.sefr-online.com/_next/image?q=75&url=https%3A%2F%2Fsefr.centracdn.net%2Fclient%2Fdynamic%2Fimages%2F1553_fc3899e42f-16_nantia_trouser_austere_beige_cotton_0813-large.jpg&w=1920',label:'01 / WHITE & BEIGE',title:'화이트 셔츠 에센셜',desc:'클린 화이트 셔츠 + 베이지 와이드 트라우저 + 심플 플랫슈즈'},
+   {photo:'https://cdn.clothbase.com/uploads/f220857e-afac-4605-8dde-e2c80b3e4375/P00773456_b1.jpg',label:'02 / CAMEL LAYERS',title:'카멜 톤온톤 레이어',desc:'베이지 브이넥 니트 + 카멜 롱 코트 + 와이드 팬츠'},
+   {photo:'https://www.uniqlo.com/tw/hmall/test/u0000000020207/sku/561/COL30.jpg',label:'03 / SOFT NEUTRALS',title:'소프트 뉴트럴 룩',desc:'라이트 베이지 니트 + 스트레이트 트라우저 + 로퍼'}
   ]
  };
  const selected=looks[vibe]||looks['미니멀'];
