@@ -18,31 +18,31 @@ form.addEventListener('submit',e=>{
    {photo:'photo-1515886657613-9f3515b0c78f',label:'01 / SOFT FEMININE',title:'로맨틱 데이트 룩',desc:'파스텔 니트 + 플레어 스커트 + 메리제인'},
    {photo:'photo-1490481651871-ab68de25d43d',label:'02 / ROMANTIC LAYER',title:'플로럴 레이어드',desc:'플라워 블라우스 + 가벼운 레이어드 스커트'},
    {photo:'photo-1525507119028-ed4c629a60a3',label:'03 / SWEET WEEKEND',title:'스위트 주말 룩',desc:'리본 디테일 톱 + 부드러운 실루엣'},
-   {photo:'photo-1485230895905-ec40ba36b9bc',label:'04 / CAFE DATE',title:'파스텔 카페 룩',desc:'크롭 가디건 + 하이웨이스트 스커트'}
+
   ],
   '시크':[
    {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 재킷 + 스트레이트 슬랙스'},
    {photo:'photo-1509631179647-0177331693ae',label:'02 / CITY MONOCHROME',title:'시티 모노크롬',desc:'차콜 톱 + 롱 아우터 + 앵클부츠'},
    {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 시크',desc:'슬림한 원피스 + 미니멀 액세서리'},
-   {photo:'photo-1483985988355-763728e1935b',label:'04 / COOL DAILY',title:'쿨 데일리 룩',desc:'레더 포인트 + 데님 + 날렵한 슈즈'}
+
   ],
   '청순':[
    {photo:'photo-1551232864-3f0890e580d9',label:'01 / PURE & SOFT',title:'퓨어 소프트 룩',desc:'아이보리 니트 + 깨끗한 라인의 스커트'},
    {photo:'photo-1544441893-675973e31985',label:'02 / CLEAN LAYER',title:'클린 레이어드',desc:'화이트 셔츠 + 라이트 톤 데님'},
    {photo:'photo-1566206091558-7f218b696731',label:'03 / FRESH DAY',title:'프레시 데이 룩',desc:'소프트 컬러 카디건 + 플리츠 스커트'},
-   {photo:'photo-1485968579580-b6d095142e6e',label:'04 / SOFT KNIT',title:'소프트 니트 데이',desc:'가벼운 니트 + 내추럴 롱 스커트'}
+
   ],
   '힙한 스트릿':[
    {photo:'photo-1523398002811-999ca8dec234',label:'01 / OVERSIZED STREET',title:'오버핏 스트릿',desc:'박시 티셔츠 + 와이드 데님 + 스니커즈'},
    {photo:'photo-1529139574466-a303027c1d8b',label:'02 / CITY CARGO',title:'시티 카고 룩',desc:'유틸리티 재킷 + 카고 팬츠 + 볼캡'},
    {photo:'photo-1524504388940-b1c1722653e1',label:'03 / SPORTY MIX',title:'스포티 스트릿 믹스',desc:'스포티 톱 + 루즈 팬츠 + 청키 스니커즈'},
-   {photo:'photo-1496747611176-843222e1e57c',label:'04 / DENIM STREET',title:'데님 레이어 스트릿',desc:'데님 아우터 + 그래픽 티셔츠 + 와이드 팬츠'}
+
   ],
   '미니멀':[
    {photo:'photo-1594633312681-425c7b97ccd1',label:'01 / CLEAN ESSENTIAL',title:'클린 에센셜',desc:'베이직 셔츠 + 와이드 슬랙스'},
    {photo:'photo-1539533018447-63fcce2678e3',label:'02 / QUIET LAYER',title:'콰이어트 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
    {photo:'photo-1515377905703-c4788e51af15',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'},
-   {photo:'photo-1503342217505-b0a15ec3261c',label:'04 / SOFT STRUCTURE',title:'소프트 구조미',desc:'심플한 재킷 + 정돈된 데님 + 미니백'}
+
   ]
  };
  const selected=looks[vibe]||looks['미니멀'];
@@ -53,7 +53,7 @@ form.addEventListener('submit',e=>{
  <p class="eyebrow">YOUR PERSONAL STYLE REPORT</p><h3>당신을 위한 스타일 제안</h3>
  <div class="result-columns"><div class="result-block"><h4>01. 퍼스널 컬러 · ${color}</h4><p>${colorText}</p><h4>02. 얼굴 이미지 · ${face}</h4><p>${faceText}</p></div>
  <div class="result-block"><h4>03. 체형 밸런스 · ${body}</h4><p>${bodyText}</p><h4>04. 추천 코디</h4><p><b>${baseLook}</b><br>선호 핏: ${fit}<br>착용 상황: ${occasion}<br>원하는 분위기: ${vibe}</p></div></div>
- <section class="lookbook"><div class="lookbook-heading"><div><p class="eyebrow">YOUR LOOKBOOK / 03</p><h4>${vibe} 무드로 완성한 3가지 룩</h4></div><p>서로 다른 사진으로 보는<br>하나의 스타일 방향</p></div>
+ <section class="lookbook"><div class="lookbook-heading"><div><p class="eyebrow">YOUR LOOKBOOK / 05</p><h4>${vibe} 무드로 완성한 3가지 룩</h4></div><p>스타일마다 다른 코디 3가지<br>각 룩에 맞춘 이미지 큐레이션</p></div>
  <div class="look-grid">
  ${selected.map((look,i)=>`<article class="look-card"><img src="${img(look.photo)}" alt="${look.title} 패션 스타일 참고 이미지" loading="lazy"><div><span>${look.label}</span><h5>${look.title}</h5><p>${look.desc}</p></div></article>`).join('')}
  </div><p class="lookbook-note">세 사진은 선택한 분위기 안에서 서로 다른 코디 아이디어를 보여주는 참고용 이미지입니다. 실제 구매 상품이나 사용자 사진을 합성한 결과는 아닙니다.</p></section>
