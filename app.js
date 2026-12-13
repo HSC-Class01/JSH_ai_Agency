@@ -16,28 +16,33 @@ form.addEventListener('submit',e=>{
  const looks={
   '러블리':[
    {photo:'photo-1515886657613-9f3515b0c78f',label:'01 / SOFT FEMININE',title:'로맨틱 데이트 룩',desc:'파스텔 니트 + 플레어 스커트 + 메리제인'},
-   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / ROMANTIC LAYER',title:'플로럴 레이어드',desc:'플라워 디테일 블라우스 + 하늘하늘한 스커트'},
-   {photo:'photo-1525507119028-ed4c629a60a3',label:'03 / SWEET WEEKEND',title:'스위트 주말 룩',desc:'리본 포인트 톱 + 부드러운 실루엣 + 플랫슈즈'}
+   {photo:'photo-1490481651871-ab68de25d43d',label:'02 / ROMANTIC LAYER',title:'플로럴 레이어드',desc:'플라워 블라우스 + 가벼운 레이어드 스커트'},
+   {photo:'photo-1525507119028-ed4c629a60a3',label:'03 / SWEET WEEKEND',title:'스위트 주말 룩',desc:'리본 디테일 톱 + 부드러운 실루엣'},
+   {photo:'photo-1485230895905-ec40ba36b9bc',label:'04 / CAFE DATE',title:'파스텔 카페 룩',desc:'크롭 가디건 + 하이웨이스트 스커트'}
   ],
   '시크':[
-   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 블랙 재킷 + 스트레이트 슬랙스'},
+   {photo:'photo-1539109136881-3be0616acf4b',label:'01 / MODERN TAILORING',title:'모던 테일러링',desc:'구조적인 재킷 + 스트레이트 슬랙스'},
    {photo:'photo-1509631179647-0177331693ae',label:'02 / CITY MONOCHROME',title:'시티 모노크롬',desc:'차콜 톱 + 롱 아우터 + 앵클부츠'},
-   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 시크',desc:'슬림한 원피스 + 미니멀 가죽 액세서리'}
+   {photo:'photo-1487222477894-8943e31ef7b2',label:'03 / EVENING CHIC',title:'이브닝 시크',desc:'슬림한 원피스 + 미니멀 액세서리'},
+   {photo:'photo-1483985988355-763728e1935b',label:'04 / COOL DAILY',title:'쿨 데일리 룩',desc:'레더 포인트 + 데님 + 날렵한 슈즈'}
   ],
   '청순':[
    {photo:'photo-1551232864-3f0890e580d9',label:'01 / PURE & SOFT',title:'퓨어 소프트 룩',desc:'아이보리 니트 + 깨끗한 라인의 스커트'},
    {photo:'photo-1544441893-675973e31985',label:'02 / CLEAN LAYER',title:'클린 레이어드',desc:'화이트 셔츠 + 라이트 톤 데님'},
-   {photo:'photo-1566206091558-7f218b696731',label:'03 / FRESH DAY',title:'프레시 데이 룩',desc:'소프트 컬러 카디건 + 플리츠 스커트'}
+   {photo:'photo-1566206091558-7f218b696731',label:'03 / FRESH DAY',title:'프레시 데이 룩',desc:'소프트 컬러 카디건 + 플리츠 스커트'},
+   {photo:'photo-1485968579580-b6d095142e6e',label:'04 / SOFT KNIT',title:'소프트 니트 데이',desc:'가벼운 니트 + 내추럴 롱 스커트'}
   ],
   '힙한 스트릿':[
-   {photo:'https://cdn.shop-list.com/res/up/shoplist/shp/__thum370__/wego/WE23SP01-M0016/18.jpg',label:'01 / HOODIE & CARGO',title:'오버핏 후디 스트릿',desc:'루즈한 화이트 후디 + 올리브 카고 팬츠 + 스니커즈'},
-   {photo:'https://image.msscdn.net/thumbnails/snap/images/2024/11/04/35b7e126895e4184bbbd1a35521479e6.jpg?w=780',label:'02 / CITY STREET',title:'시티 카고 룩',desc:'더스티 피치 후디 + 와이드 카고 팬츠 + 볼캡'},
-   {photo:'https://media.suara.com/pictures/original/2025/07/31/34391-inspirasi-outtfit-pakai-sepatu-new-balance-google-ai.jpg',label:'03 / SPORTY STREET',title:'스포티 스트릿 믹스',desc:'오버핏 스웨트셔츠 + 루즈 팬츠 + 청키 스니커즈'}
+   {photo:'photo-1523398002811-999ca8dec234',label:'01 / OVERSIZED STREET',title:'오버핏 스트릿',desc:'박시 티셔츠 + 와이드 데님 + 스니커즈'},
+   {photo:'photo-1529139574466-a303027c1d8b',label:'02 / CITY CARGO',title:'시티 카고 룩',desc:'유틸리티 재킷 + 카고 팬츠 + 볼캡'},
+   {photo:'photo-1524504388940-b1c1722653e1',label:'03 / SPORTY MIX',title:'스포티 스트릿 믹스',desc:'스포티 톱 + 루즈 팬츠 + 청키 스니커즈'},
+   {photo:'photo-1525507119028-ed4c629a60a3',label:'04 / DENIM STREET',title:'데님 레이어 스트릿',desc:'데님 아우터 + 그래픽 티셔츠 + 와이드 팬츠'}
   ],
   '미니멀':[
    {photo:'photo-1594633312681-425c7b97ccd1',label:'01 / CLEAN ESSENTIAL',title:'클린 에센셜',desc:'베이직 셔츠 + 와이드 슬랙스'},
    {photo:'photo-1539533018447-63fcce2678e3',label:'02 / QUIET LAYER',title:'콰이어트 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
-   {photo:'photo-1515377905703-c4788e51af15',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'}
+   {photo:'photo-1515377905703-c4788e51af15',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'},
+   {photo:'photo-1483985988355-763728e1935b',label:'04 / SOFT STRUCTURE',title:'소프트 구조미',desc:'심플한 재킷 + 정돈된 데님 + 미니백'}
   ]
  };
  const selected=looks[vibe]||looks['미니멀'];
