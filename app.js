@@ -33,9 +33,9 @@ form.addEventListener('submit',e=>{
 
   ],
   '힙한 스트릿':[
-   {photo:'photo-1523398002811-999ca8dec234',label:'01 / OVERSIZED STREET',title:'오버핏 스트릿',desc:'박시 티셔츠 + 와이드 데님 + 스니커즈'},
-   {photo:'photo-1529139574466-a303027c1d8b',label:'02 / CITY CARGO',title:'시티 카고 룩',desc:'유틸리티 재킷 + 카고 팬츠 + 볼캡'},
-   {photo:'photo-1524504388940-b1c1722653e1',label:'03 / SPORTY MIX',title:'스포티 스트릿 믹스',desc:'스포티 톱 + 루즈 팬츠 + 청키 스니커즈'},
+   {photo:'https://c.imgz.jp/192/89503192/89503192b_b_03_500.jpg',label:'01 / HOODIE & CARGO',title:'후디 카고 스트릿',desc:'오버핏 화이트 후디 + 블랙 카고 팬츠 + 스니커즈'},
+   {photo:'https://image.msscdn.net/thumbnails/snap/images/2024/11/04/35b7e126895e4184bbbd1a35521479e6.jpg?w=780',label:'02 / URBAN UTILITY',title:'어반 유틸리티 룩',desc:'브라운 오버핏 후디 + 올리브 와이드 카고 + 스니커즈'},
+   {photo:'https://assets.superbalistcdn.co.za/860x1252/filters%3Aquality%2875%29%3Aformat%28jpg%29/3213600/original.jpg',label:'03 / GRAPHIC STREET',title:'그래픽 후디 데일리',desc:'그래픽 집업 후디 + 루즈 데님 + 캐주얼 스니커즈'},
 
   ],
   '미니멀':[
