@@ -36,13 +36,13 @@ form.addEventListener('submit',e=>{
    {photo:'photo-1523398002811-999ca8dec234',label:'01 / OVERSIZED STREET',title:'오버핏 스트릿',desc:'박시 티셔츠 + 와이드 데님 + 스니커즈'},
    {photo:'photo-1529139574466-a303027c1d8b',label:'02 / CITY CARGO',title:'시티 카고 룩',desc:'유틸리티 재킷 + 카고 팬츠 + 볼캡'},
    {photo:'photo-1524504388940-b1c1722653e1',label:'03 / SPORTY MIX',title:'스포티 스트릿 믹스',desc:'스포티 톱 + 루즈 팬츠 + 청키 스니커즈'},
-   {photo:'photo-1525507119028-ed4c629a60a3',label:'04 / DENIM STREET',title:'데님 레이어 스트릿',desc:'데님 아우터 + 그래픽 티셔츠 + 와이드 팬츠'}
+   {photo:'photo-1496747611176-843222e1e57c',label:'04 / DENIM STREET',title:'데님 레이어 스트릿',desc:'데님 아우터 + 그래픽 티셔츠 + 와이드 팬츠'}
   ],
   '미니멀':[
    {photo:'photo-1594633312681-425c7b97ccd1',label:'01 / CLEAN ESSENTIAL',title:'클린 에센셜',desc:'베이직 셔츠 + 와이드 슬랙스'},
    {photo:'photo-1539533018447-63fcce2678e3',label:'02 / QUIET LAYER',title:'콰이어트 레이어드',desc:'파인 니트 + 롱 코트 + 로퍼'},
    {photo:'photo-1515377905703-c4788e51af15',label:'03 / EVERYDAY EDIT',title:'에센셜 데일리',desc:'톤온톤 톱 + 스트레이트 팬츠'},
-   {photo:'photo-1483985988355-763728e1935b',label:'04 / SOFT STRUCTURE',title:'소프트 구조미',desc:'심플한 재킷 + 정돈된 데님 + 미니백'}
+   {photo:'photo-1503342217505-b0a15ec3261c',label:'04 / SOFT STRUCTURE',title:'소프트 구조미',desc:'심플한 재킷 + 정돈된 데님 + 미니백'}
   ]
  };
  const selected=looks[vibe]||looks['미니멀'];
